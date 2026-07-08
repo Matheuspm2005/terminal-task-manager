@@ -59,7 +59,7 @@ elif operacao == "remove":
         print("Especifique o ID da tarefa a ser removida")
         print("Exempo: remove 2")
         sys.exit(1)
-
+        
     tarefa = int(sys.argv[2])
     lista = removerTarefa(lista, tarefa)
     salvarTarefas(lista)
@@ -70,5 +70,5 @@ elif operacao == "list":
     listarTarefas(lista)
 
 else:
-
     print(f"operacao '{operacao}' desconhecida. Comandos validos: add, remove, list")
+    
